@@ -1,0 +1,5 @@
+<resources>
+    <string name="menu_tarea16">Tarea 16 · Navigation Component</string>
+    <string name="detalle">Detalle del producto</string>
+    <string name="menu_tarea16_drawer">Tarea 16 · Navigation Drawer</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="drawer_primary">#0B1F3A</color>
+    <color name="drawer_primary_dark">#071629</color>
+    <color name="drawer_accent">#00796B</color>
+    <color name="drawer_text">#334155</color>
+    <color name="drawer_disabled">#94A3B8</color>
+    <color name="drawer_background">#FFFFFF</color>
+</resources>

@@ -9,6 +9,8 @@ import androidx.appcompat.app.AlertDialog
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        window.addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+        if (android.os.Build.VERSION.SDK_INT >= 27) setTurnScreenOn(true)
         setContentView(R.layout.activity_main)
         findViewById<Button>(R.id.menu_saludo).setOnClickListener {
             startActivity(Intent(this, SaludoActivity::class.java))
@@ -32,7 +34,7 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.menu_dispositivos).setOnClickListener {
             AlertDialog.Builder(this).setTitle("Taller 11")
                 .setItems(arrayOf("Dispositivos", "Libros")) { _, opcion ->
-                    if (opcion == 0) startActivity(Intent(this, DispositivosActivity::class.java))
+                    if (opcion == 0) startActivity(Intent(this, DispositivosTaller11Activity::class.java))
                     else startActivity(Intent(this, LibrosActivity::class.java))
                 }.show()
         }
@@ -43,6 +45,18 @@ class MainActivity : AppCompatActivity() {
                         .putExtra(ContactosActivity.EXTRA_GRID, opcion == 1)
                         .putExtra(ContactosActivity.EXTRA_INTENTS, false))
                 }.show()
+        }
+        findViewById<Button>(R.id.menu_tarea13).setOnClickListener {
+            startActivity(Intent(this, DispositivosActivity::class.java))
+        }
+        findViewById<Button>(R.id.menu_taller15).setOnClickListener {
+            startActivity(Intent(this, MenuTaller15Activity::class.java))
+        }
+        findViewById<Button>(R.id.menu_tarea16).setOnClickListener {
+            startActivity(Intent(this, MenuActivity::class.java))
+        }
+        findViewById<Button>(R.id.menu_drawer).setOnClickListener {
+            startActivity(Intent(this, DrawerActivity::class.java))
         }
         findViewById<Button>(R.id.menu_taller14).setOnClickListener {
             startActivity(Intent(this, ContactosActivity::class.java).putExtra(ContactosActivity.EXTRA_INTENTS, true))

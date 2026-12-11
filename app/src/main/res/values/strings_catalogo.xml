@@ -1,0 +1,9 @@
+<resources>
+    <string name="titulo_catalogo">Dispositivos</string>
+    <string name="titulo_catalogo_contador">Dispositivos (%1$d)</string>
+    <string name="ver_cuadricula">Ver en cuadrícula</string>
+    <string name="ver_lista">Ver en lista</string>
+    <string name="pista_nuevo">Nombre del dispositivo</string>
+    <string name="descripcion_nueva">Agregado por el usuario</string>
+    <string name="ver_libros_catalogo">Ver libros</string>
+</resources>

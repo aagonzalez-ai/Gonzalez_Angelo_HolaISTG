@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="#F4F6F9">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/text_slideshow" android:textSize="26sp" android:textColor="#0B1F3A" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/presentacion_intro" android:textSize="16sp" android:textColor="#475569" android:layout_marginTop="8dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="vertical" android:background="@drawable/fondo_tarjeta">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:minHeight="60dp" android:gravity="center_vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/presentacion_catalogo" android:textSize="18sp" android:textColor="#0B1F3A" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/presentacion_catalogo_text" android:textSize="15sp" android:textColor="#475569" android:layout_marginTop="6dp" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="vertical" android:background="@drawable/fondo_tarjeta">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:minHeight="60dp" android:gravity="center_vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/presentacion_proveedores" android:textSize="18sp" android:textColor="#0B1F3A" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/presentacion_proveedores_text" android:textSize="15sp" android:textColor="#475569" android:layout_marginTop="6dp" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="vertical" android:background="@drawable/fondo_tarjeta">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:minHeight="60dp" android:gravity="center_vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/presentacion_objetivo" android:textSize="18sp" android:textColor="#0B1F3A" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/presentacion_objetivo_text" android:textSize="15sp" android:textColor="#475569" android:layout_marginTop="6dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

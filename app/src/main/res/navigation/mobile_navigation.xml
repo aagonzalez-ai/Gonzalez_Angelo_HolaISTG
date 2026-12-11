@@ -1,0 +1,6 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/mobile_navigation" app:startDestination="@id/nav_home">
+<fragment android:id="@+id/nav_home" android:name="ec.istg.edu.ec.holaistg.DrawerHomeFragment" android:label="@string/menu_home" tools:layout="@layout/fragment_drawer_home"/>
+<fragment android:id="@+id/nav_gallery" android:name="ec.istg.edu.ec.holaistg.DrawerGalleryFragment" android:label="@string/menu_gallery" tools:layout="@layout/fragment_drawer_gallery"/>
+<fragment android:id="@+id/nav_slideshow" android:name="ec.istg.edu.ec.holaistg.DrawerSlideshowFragment" android:label="@string/menu_slideshow" tools:layout="@layout/fragment_drawer_slideshow"/>
+<fragment android:id="@+id/nav_proveedores" android:name="ec.istg.edu.ec.holaistg.DrawerProveedoresFragment" android:label="@string/menu_proveedores" tools:layout="@layout/fragment_drawer_proveedores"/>
+</navigation>

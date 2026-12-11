@@ -13,6 +13,10 @@
         <Button android:id="@+id/menu_pendientes" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginBottom="6dp" android:textAllCaps="false" android:text="@string/menu_pendientes" />
         <Button android:id="@+id/menu_dispositivos" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginBottom="6dp" android:textAllCaps="false" android:text="@string/menu_dispositivos" />
         <Button android:id="@+id/menu_contactos" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginBottom="6dp" android:textAllCaps="false" android:text="@string/menu_contactos" />
+        <Button android:id="@+id/menu_tarea13" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginBottom="6dp" android:textAllCaps="false" android:text="@string/menu_tarea13" />
         <Button android:id="@+id/menu_taller14" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginBottom="6dp" android:textAllCaps="false" android:text="@string/menu_taller14" />
+        <Button android:id="@+id/menu_taller15" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginBottom="6dp" android:textAllCaps="false" android:text="@string/menu_taller15" />
+        <Button android:id="@+id/menu_tarea16" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:textAllCaps="false" android:text="@string/menu_tarea16" />
+        <Button android:id="@+id/menu_drawer" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:layout_marginTop="6dp" android:textAllCaps="false" android:text="@string/menu_tarea16_drawer" />
     </LinearLayout>
 </ScrollView>

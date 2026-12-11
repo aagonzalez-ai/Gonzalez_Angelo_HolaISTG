@@ -10,4 +10,5 @@
     <string name="menu_libros">Taller 11 · Libros (GridView)</string>
     <string name="menu_contactos">Taller 12 · RecyclerView</string>
     <string name="menu_contactos_grid">Taller 12 · Contactos (cuadrícula)</string>
+    <string name="menu_tarea13">Tarea 13 · Catálogo RecyclerView</string>
 </resources>

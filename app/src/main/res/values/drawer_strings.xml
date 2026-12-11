@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="negocio">Ferretería ISTG</string>
+    <string name="menu_home">Inicio</string>
+    <string name="text_home">Bienvenido a Ferretería ISTG</string>
+    <string name="menu_gallery">Galería</string>
+    <string name="text_gallery">Catálogo de productos</string>
+    <string name="menu_slideshow">Presentación</string>
+    <string name="text_slideshow">Información del negocio</string>
+    <string name="menu_proveedores">Proveedores</string>
+    <string name="text_proveedores">Ferretería El Tornillo\nDistribuidora Andina\nImportadora Costa\nMaderas del Guayas</string>
+    <string name="home_intro">Consulta el catálogo, conoce el negocio y revisa la lista de proveedores desde el menú lateral.</string>
+    <string name="home_catalogo">Ver catálogo</string>
+    <string name="home_proveedores">Ver proveedores</string>
+    <string name="home_presentacion">Conocer el negocio</string>
+    <string name="gallery_intro">Herramientas y artículos de ferretería disponibles en el catálogo de práctica.</string>
+    <string name="proveedores_intro">Listado de proveedores de la ferretería.</string>
+    <string name="presentacion_intro">Ferretería ISTG es un negocio ficticio para practicar la navegación entre pantallas en Android.</string>
+    <string name="presentacion_catalogo">Productos</string>
+    <string name="presentacion_catalogo_text">Herramientas manuales y eléctricas para trabajos de mantenimiento y construcción.</string>
+    <string name="presentacion_proveedores">Proveedores</string>
+    <string name="presentacion_proveedores_text">Consulta los cuatro proveedores registrados en el menú lateral.</string>
+    <string name="presentacion_objetivo">Atención al cliente</string>
+    <string name="presentacion_objetivo_text">Organizar la información del negocio y facilitar la consulta del catálogo.</string>
+    <string name="header_subtitle">Clientes, proveedores y productos</string>
+    <string name="producto_1">Martillo</string>
+    <string name="producto_2">Destornillador</string>
+    <string name="producto_3">Taladro</string>
+    <string name="producto_4">Cinta métrica</string>
+    <string name="producto_5">Llave inglesa</string>
+    <string name="producto_6">Alicate</string>
+    <string name="proveedor_1">Ferretería El Tornillo</string>
+    <string name="proveedor_2">Distribuidora Andina</string>
+    <string name="proveedor_3">Importadora Costa</string>
+    <string name="proveedor_4">Maderas del Guayas</string>
+</resources>

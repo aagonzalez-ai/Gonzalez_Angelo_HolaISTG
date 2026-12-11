@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DrawerISTG" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/drawer_primary</item>
+        <item name="colorPrimaryVariant">@color/drawer_primary_dark</item>
+        <item name="colorPrimaryDark">@color/drawer_primary_dark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorOnSurface">@color/drawer_text</item>
+        <item name="colorSurface">@color/drawer_background</item>
+        <item name="android:textColorSecondary">@color/drawer_text</item>
+        <item name="colorControlNormal">@color/drawer_text</item>
+        <item name="android:windowBackground">@color/drawer_background</item>
+        <item name="android:colorBackground">@color/drawer_background</item>
+        <item name="colorSecondary">@color/drawer_accent</item>
+        <item name="android:textColorPrimary">@color/drawer_text</item>
+        <item name="android:statusBarColor">@color/drawer_primary</item>
+        <item name="android:navigationBarColor">@color/drawer_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

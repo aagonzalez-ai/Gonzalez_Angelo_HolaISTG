@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="144dp"
+    android:background="#0B1F3A" android:gravity="bottom" android:padding="20dp" android:orientation="vertical">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/negocio" android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/header_subtitle" android:textColor="#CBD5E1" android:textSize="14sp" android:layout_marginTop="4dp" />
+</LinearLayout>

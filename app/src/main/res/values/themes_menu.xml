@@ -1,0 +1,19 @@
+<resources>
+    <style name="Base.Theme.Taller15" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/menu_azul</item>
+        <item name="colorPrimaryVariant">@color/menu_azul_oscuro</item>
+        <item name="colorSecondary">@color/menu_acento</item>
+        <item name="colorOnPrimary">@color/menu_blanco</item>
+        <item name="colorOnSurface">@color/menu_texto</item>
+        <item name="colorSurface">@color/menu_fondo</item>
+        <item name="android:windowBackground">@color/menu_fondo</item>
+        <item name="android:colorBackground">@color/menu_fondo</item>
+        <item name="android:textColorPrimary">@color/menu_texto</item>
+        <item name="android:textColorSecondary">@color/menu_texto_secundario</item>
+        <item name="android:statusBarColor">@color/menu_azul</item>
+        <item name="android:navigationBarColor">@color/menu_fondo</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+    <style name="Theme.Taller15" parent="Base.Theme.Taller15" />
+</resources>

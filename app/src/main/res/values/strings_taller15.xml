@@ -1,0 +1,8 @@
+<resources>
+    <string name="menu_taller15">Taller 15 · Menú con Fragments</string>
+    <string name="nombre_negocio">Ferretería ISTG</string>
+    <string name="lema_negocio">Clientes, proveedores y productos</string>
+    <string name="clientes">Clientes</string>
+    <string name="proveedores">Proveedores</string>
+    <string name="productos">Productos</string>
+</resources>
