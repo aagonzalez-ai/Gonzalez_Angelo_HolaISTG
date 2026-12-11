@@ -1,7 +1,9 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <com.google.android.material.card.MaterialCardView
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/cardDispositivo"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
@@ -10,18 +12,53 @@
     android:focusable="true"
     app:cardCornerRadius="12dp"
     app:cardElevation="2dp"
-    app:strokeWidth="0dp">
-    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:orientation="vertical" android:padding="10dp" android:minHeight="88dp">
-        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:orientation="horizontal" android:gravity="center_vertical">
-            <ImageView android:id="@+id/ivIcono" android:layout_width="34dp" android:layout_height="34dp"
-                android:scaleType="fitCenter" android:tint="?attr/colorOnSurface" android:importantForAccessibility="no" />
-            <TextView android:id="@+id/tvNombre" android:layout_width="0dp" android:layout_height="wrap_content"
-                android:layout_weight="1" android:layout_marginStart="8dp" android:textSize="16sp" android:textStyle="bold"
-                android:textColor="?attr/colorOnSurface" />
+    app:strokeWidth="0dp"
+    tools:theme="@style/Theme.HolaISTG.Catalogo">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:minHeight="88dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/ivIcono"
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:scaleType="fitCenter"
+                app:tint="?attr/colorOnSurface"
+                android:importantForAccessibility="no"
+                tools:src="@android:drawable/ic_menu_view" />
+
+            <TextView
+                android:id="@+id/tvNombre"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="?attr/colorOnSurface"
+                tools:text="Tablet" />
+
         </LinearLayout>
-        <TextView android:id="@+id/tvDescripcion" android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginTop="4dp" android:textSize="13sp" android:textColor="?attr/colorOnSurface" />
+
+        <TextView
+            android:id="@+id/tvDescripcion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="13sp"
+            android:textColor="?attr/colorOnSurface"
+            tools:text="Pantalla grande de 600 dp" />
+
     </LinearLayout>
+
 </com.google.android.material.card.MaterialCardView>
